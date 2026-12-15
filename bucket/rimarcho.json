@@ -1,0 +1,34 @@
+{
+    "version": "1.1.11",
+    "description": "RimWorld launcher and Mod manager: sorting, static checks, save compatibility, log analysis, and an MCP server for AI agents",
+    "homepage": "https://github.com/ToumanLin/RimArcho",
+    "license": "MIT",
+    "notes": "RimArcho.exe opens the window; `archo` is the terminal UI / CLI / MCP server (run `archo gui` to open the window from a terminal).",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ToumanLin/RimArcho/releases/download/v1.1.11/archo-1.1.11-windows-amd64.zip",
+            "hash": "b4d8bd15182aa541506f04c50733447f1295339f36f2640fe4bda77f6a8f125a"
+        }
+    },
+    "bin": "archo.exe",
+    "shortcuts": [
+        [
+            "RimArcho.exe",
+            "RimArcho"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/ToumanLin/RimArcho"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ToumanLin/RimArcho/releases/download/v$version/archo-$version-windows-amd64.zip"
+            }
+        },
+        "hash": {
+            "url": "https://github.com/ToumanLin/RimArcho/releases/download/v$version/archo-$version-windows-amd64.zip.sha256",
+            "regex": "([a-fA-F0-9]{64})"
+        }
+    }
+}
